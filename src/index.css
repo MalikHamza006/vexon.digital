@@ -1,8 +1,9 @@
-<<<<<<< HEAD
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #3B82F6;
+  --color-primary: #1A1A2E;
+  --color-secondary: #F5A623;
+  --color-hover: #F7C948;
   --color-cyan: #22D3EE;
   --color-dark-bg: #0B0F19;
   --color-card-bg: #1F2937;
@@ -54,6 +55,3 @@
     50% { opacity: 0.5; }
   }
 }
-=======
-@import "tailwindcss";
->>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da

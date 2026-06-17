@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import { useState } from 'react'
 import { Mail, Phone, MapPin, Send } from 'lucide-react'
 
@@ -74,10 +73,4 @@ export default function Contact() {
       </div>
     </div>
   )
-=======
-import Contact from "../sections/Contact"
-
-export default function ContactPage() {
-  return <Contact />
->>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da
 }

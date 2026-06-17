@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
@@ -274,10 +273,4 @@ export default function Portfolio() {
       </section>
     </div>
   )
-=======
-import Portfolio from "../sections/Portfolio"
-
-export default function PortfolioPage() {
-  return <Portfolio />
->>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da
 }
