@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { motion } from 'framer-motion'
 import { ArrowRight, Code, ShoppingBag, Palette, Globe, Zap, CheckCircle2, Star, Sparkles, Rocket, Shield, ChevronDown } from 'lucide-react'
 import { Link } from 'react-router-dom'
@@ -402,5 +403,22 @@ export default function Home() {
         </div>
       </section>
     </div>
+=======
+import Hero from "../sections/Hero"
+import Services from "../sections/Services"
+import Portfolio from "../sections/Portfolio"
+import WhyChoose from "../sections/WhyChoose"
+import Testimonials from "../sections/Testimonials"
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <Services />
+      <Portfolio />
+      <WhyChoose />
+      <Testimonials />
+    </>
+>>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da
   )
 }

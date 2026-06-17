@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { motion } from 'framer-motion'
 import { Code, ShoppingBag, Palette, Globe, Zap, Shield, Server, Users, BarChart, Smartphone, Cloud, Settings } from 'lucide-react'
 import { Link } from 'react-router-dom'
@@ -233,4 +234,10 @@ export default function Services() {
       </section>
     </div>
   )
+=======
+import Services from "../sections/Services"
+
+export default function ServicesPage() {
+  return <Services />
+>>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da
 }

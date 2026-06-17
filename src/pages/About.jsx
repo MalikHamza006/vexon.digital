@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 export default function About() {
   return (
     <div className="pt-32 min-h-screen bg-gradient-to-br from-[#1A1A2E] via-[#16213E] to-[#0F3460]">
@@ -29,4 +30,10 @@ export default function About() {
       </div>
     </div>
   )
+=======
+import About from "../sections/About"
+
+export default function AboutPage() {
+  return <About />
+>>>>>>> b6cdd3f4993abc282c2e07b95114738af96d01da
 }
